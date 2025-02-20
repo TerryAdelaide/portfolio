@@ -1,0 +1,85 @@
+#presentation {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 1.55%;
+  width: 100%;
+}
+
+.Titre1 h1 {
+  color: black;
+  margin: 5% auto;
+  font-size: 2.5em;
+  text-align: center;
+}
+
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px; 
+  width: 90%; 
+  margin-bottom: 3.5%;
+}
+
+.card {
+  width: 100%;
+  height: 325px; 
+  background-color: #f0f0f0;
+  border: 2px solid #ddd;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+.card-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.paragraph1 {
+  padding: 0 5%;
+  font-size: 22px;
+  font-weight: 300;
+  line-height: 1.4;
+  color: black;
+  margin-top: 1.5%;
+  font-style: italic;
+  text-align: center;
+}
+
+@media (max-width: 1024px) {
+  .gallery {
+    grid-template-columns: repeat(2, 1fr); 
+    gap: 15px;
+  }
+
+  .card {
+    height: 250px; 
+  }
+
+  .paragraph1 {
+    font-size: 20px;
+  }
+}
+
+@media (max-width: 768px) {
+  .gallery {
+    grid-template-columns: repeat(1, 1fr);
+  }
+
+  .card {
+    height: 220px; 
+  }
+
+  .paragraph1 {
+    font-size: 18px;
+  }
+}
